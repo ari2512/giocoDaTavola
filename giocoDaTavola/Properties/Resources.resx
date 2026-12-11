@@ -121,4 +121,22 @@
   <data name="1146873" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\1146873.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="0" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\0.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pedina_ranger" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pedina_ranger.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pedina_archeologa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pedina_archeologa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pedina_pilota" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pedina_pilota.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pedina_esploratore (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pedina_esploratore (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pedina_misteriosa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pedina_misteriosa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
 </root>

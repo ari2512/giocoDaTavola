@@ -15,6 +15,31 @@ namespace giocoDaTavola
         public Form1()
         {
             InitializeComponent();
+            btnLanciaDado.Visible = false;
+            pictureBox2.Visible = false;
+        }
+             
+        
+
+        private void btn_gioca_Click(object sender, EventArgs e)
+        {
+            pictureBox1.Image = Properties.Resources._0;
+            btn_gioca.Visible = false;
+            btnLanciaDado.Visible = true;
+            pictureBox2.Visible = true;
+
+
         }
     }
 }
+            
+
+        
+            
+        
+    
+    
+
+
+
+          

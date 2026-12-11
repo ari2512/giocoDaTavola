@@ -83,5 +83,23 @@
   <ItemGroup>
     <None Include="Resources\1146873.jpg" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\0.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pedina_ranger.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pedina_archeologa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pedina_pilota.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pedina_esploratore %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pedina_misteriosa.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
