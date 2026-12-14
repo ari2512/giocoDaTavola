@@ -32,17 +32,22 @@
             this.btnLanciaDado = new System.Windows.Forms.Button();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.comboBox1 = new System.Windows.Forms.ComboBox();
+            this.pictureBox4 = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
             this.SuspendLayout();
             // 
             // btn_gioca
             // 
             this.btn_gioca.BackColor = System.Drawing.Color.Goldenrod;
             this.btn_gioca.Font = new System.Drawing.Font("Microsoft YaHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_gioca.Location = new System.Drawing.Point(509, 378);
+            this.btn_gioca.Location = new System.Drawing.Point(603, 395);
             this.btn_gioca.Name = "btn_gioca";
-            this.btn_gioca.Size = new System.Drawing.Size(158, 60);
+            this.btn_gioca.Size = new System.Drawing.Size(88, 43);
             this.btn_gioca.TabIndex = 1;
             this.btn_gioca.Text = "GIOCA";
             this.btn_gioca.UseVisualStyleBackColor = false;
@@ -52,20 +57,21 @@
             // 
             this.btnLanciaDado.BackColor = System.Drawing.Color.Olive;
             this.btnLanciaDado.Font = new System.Drawing.Font("Microsoft YaHei", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLanciaDado.Location = new System.Drawing.Point(528, 12);
+            this.btnLanciaDado.Location = new System.Drawing.Point(549, 12);
             this.btnLanciaDado.Name = "btnLanciaDado";
-            this.btnLanciaDado.Size = new System.Drawing.Size(149, 58);
+            this.btnLanciaDado.Size = new System.Drawing.Size(128, 46);
             this.btnLanciaDado.TabIndex = 2;
             this.btnLanciaDado.Text = "LANCIA IL DADO";
             this.btnLanciaDado.UseVisualStyleBackColor = false;
+            this.btnLanciaDado.Click += new System.EventHandler(this.btnLanciaDado_Click);
             // 
             // pictureBox2
             // 
             this.pictureBox2.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox2.Image = global::giocoDaTavola.Properties.Resources.pedina_archeologa;
-            this.pictureBox2.Location = new System.Drawing.Point(193, 311);
+            this.pictureBox2.Location = new System.Drawing.Point(50, 78);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(58, 49);
+            this.pictureBox2.Size = new System.Drawing.Size(46, 41);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox2.TabIndex = 3;
             this.pictureBox2.TabStop = false;
@@ -80,11 +86,50 @@
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
+            // pictureBox3
+            // 
+            this.pictureBox3.BackColor = System.Drawing.Color.Transparent;
+            this.pictureBox3.Image = global::giocoDaTavola.Properties.Resources.pedina_esploratore__1_;
+            this.pictureBox3.Location = new System.Drawing.Point(71, 96);
+            this.pictureBox3.Name = "pictureBox3";
+            this.pictureBox3.Size = new System.Drawing.Size(46, 41);
+            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox3.TabIndex = 4;
+            this.pictureBox3.TabStop = false;
+            // 
+            // comboBox1
+            // 
+            this.comboBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.comboBox1.FormattingEnabled = true;
+            this.comboBox1.Items.AddRange(new object[] {
+            "Esploratrice",
+            "Ranger",
+            "Pilota",
+            "Archeologa"});
+            this.comboBox1.Location = new System.Drawing.Point(25, 49);
+            this.comboBox1.Name = "comboBox1";
+            this.comboBox1.Size = new System.Drawing.Size(345, 23);
+            this.comboBox1.TabIndex = 5;
+            this.comboBox1.Text = "SELEZIONE PERSONAGGIO GIOCATORE 1";
+            // 
+            // pictureBox4
+            // 
+            this.pictureBox4.Image = global::giocoDaTavola.Properties.Resources.dice3;
+            this.pictureBox4.Location = new System.Drawing.Point(485, 12);
+            this.pictureBox4.Name = "pictureBox4";
+            this.pictureBox4.Size = new System.Drawing.Size(58, 53);
+            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox4.TabIndex = 6;
+            this.pictureBox4.TabStop = false;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(689, 450);
+            this.Controls.Add(this.pictureBox4);
+            this.Controls.Add(this.comboBox1);
+            this.Controls.Add(this.pictureBox3);
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.btnLanciaDado);
             this.Controls.Add(this.btn_gioca);
@@ -93,6 +138,8 @@
             this.Text = "Jumanji";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -103,6 +150,9 @@
         private System.Windows.Forms.Button btn_gioca;
         private System.Windows.Forms.Button btnLanciaDado;
         private System.Windows.Forms.PictureBox pictureBox2;
+        private System.Windows.Forms.PictureBox pictureBox3;
+        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.PictureBox pictureBox4;
     }
 }
 
