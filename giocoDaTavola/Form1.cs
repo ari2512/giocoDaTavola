@@ -72,16 +72,16 @@ namespace giocoDaTavola
 
 
                 case "esploratore":
-                    pictureBox3.Image = Properties.Resources.pedina_esploratore__1_;
+                    pictureBox3.Image = Properties.Resources.pespl;
                     break;
                 case "ranger":
-                    pictureBox3.Image = Properties.Resources.pedina_ranger;
+                    pictureBox3.Image = Properties.Resources.prang;
                     break;
                 case "pilota":
-                    pictureBox3.Image = Properties.Resources.pedina_pilota;
+                    pictureBox3.Image = Properties.Resources.ppil;
                     break;
                 case "archeologa":
-                    pictureBox3.Image = Properties.Resources.pedina_archeologa;
+                    pictureBox3.Image = Properties.Resources.parch;
                     break;
 
             }
@@ -101,16 +101,16 @@ namespace giocoDaTavola
             switch (scelta)
             {
                 case "esploratore":
-                    pictureBox2.Image = Properties.Resources.pedina_esploratore__1_;
+                    pictureBox2.Image = Properties.Resources.pespl;
                     break;
                 case "ranger":
-                    pictureBox2.Image = Properties.Resources.pedina_ranger;
+                    pictureBox2.Image = Properties.Resources.prang;
                     break;
                 case "pilota":
-                    pictureBox2.Image = Properties.Resources.pedina_pilota;
+                    pictureBox2.Image = Properties.Resources.ppil;
                     break;
                 case "archeologa":
-                    pictureBox2.Image = Properties.Resources.pedina_archeologa;
+                    pictureBox2.Image = Properties.Resources.parch;
                     break;
             }
 
@@ -153,7 +153,7 @@ namespace giocoDaTavola
                     startY + (riga * altezzaCasella)
                 );
 
-                // Controllo vittoria Giocatore 1
+             
                 if (casellaG1 == 30)
                 {
                     MessageBox.Show("CONGRATULAZIONI PLAYER1 SEI IL VINCITORE!!!");
@@ -162,7 +162,7 @@ namespace giocoDaTavola
                     return;
                 }
 
-                // Passa al turno successivo
+                
                 turno = 2;
                 label1.Text = "Turno: Giocatore 2";
             }
@@ -180,7 +180,7 @@ namespace giocoDaTavola
                     startY + (riga * altezzaCasella)
                 );
 
-                // Controllo vittoria Giocatore 2
+                
                 if (casellaG2 == 30)
                 {
                     MessageBox.Show("CONGRATULAZIONI PLAYER2 SEI IL VINCITORE!!!");
@@ -189,11 +189,14 @@ namespace giocoDaTavola
                     return;
                 }
 
-                // Torna al turno del Giocatore 1
+             
                 turno = 1;
                 label1.Text = "Turno: Giocatore 1";
+
             }
         }
+     
+
     }
     
 }

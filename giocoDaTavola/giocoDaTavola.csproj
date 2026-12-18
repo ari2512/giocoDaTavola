@@ -119,5 +119,35 @@
   <ItemGroup>
     <None Include="Resources\dice6.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pedina_ranger %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pedina_pilota %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pedina_misteriosa %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pedina_archeologa %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pedina_esploratore %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\prang.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ppil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pmist.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\parch.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pespl.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

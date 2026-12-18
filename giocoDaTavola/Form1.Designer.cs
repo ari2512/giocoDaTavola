@@ -124,7 +124,7 @@
             // pictureBox3
             // 
             this.pictureBox3.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBox3.Image = global::giocoDaTavola.Properties.Resources.pedina_misteriosa;
+            this.pictureBox3.Image = global::giocoDaTavola.Properties.Resources.pedina_misteriosa__1_;
             this.pictureBox3.Location = new System.Drawing.Point(40, 87);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(46, 41);
@@ -135,7 +135,7 @@
             // pictureBox2
             // 
             this.pictureBox2.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBox2.Image = global::giocoDaTavola.Properties.Resources.pedina_misteriosa;
+            this.pictureBox2.Image = global::giocoDaTavola.Properties.Resources.pmist;
             this.pictureBox2.Location = new System.Drawing.Point(68, 87);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(46, 41);
